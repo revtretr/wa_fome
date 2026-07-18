@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.ucv.bankgest.controller.CuentaController"
+      spacing="20" stylesheets="@styles/app.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <VBox spacing="8" prefWidth="260">
+        <Label text="Abrir Cuenta" styleClass="titulo-seccion"/>
+        <Label text="Cliente"/>
+        <ComboBox fx:id="cmbCliente" maxWidth="Infinity"/>
+        <Label text="Tipo de cuenta"/>
+        <ComboBox fx:id="cmbTipo" maxWidth="Infinity"/>
+        <Label text="Saldo inicial (S/)"/>
+        <TextField fx:id="txtSaldoInicial"/>
+        <Button text="Abrir Cuenta" onAction="#onAbrirCuenta" styleClass="boton-accion"/>
+        <Label fx:id="lblMensaje" styleClass="mensaje" wrapText="true"/>
+        <Separator/>
+        <Label text="Detalle de la cuenta seleccionada" styleClass="titulo-seccion"/>
+        <Label text="Titular:"/>
+        <Label fx:id="lblDetalleTitular"/>
+        <Label text="Tipo:"/>
+        <Label fx:id="lblDetalleTipo"/>
+        <Label text="Saldo actual:"/>
+        <Label fx:id="lblDetalleSaldo"/>
+    </VBox>
+    <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <Label text="Cuentas del Banco" styleClass="titulo-seccion"/>
+        <ListView fx:id="listaCuentas" VBox.vgrow="ALWAYS"/>
+    </VBox>
+</HBox>

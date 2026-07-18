@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.ucv.bankgest.controller.TransaccionController"
+      spacing="20" stylesheets="@styles/app.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <VBox spacing="8" prefWidth="280">
+        <Label text="Nueva Operación" styleClass="titulo-seccion"/>
+        <Label text="Cuenta"/>
+        <ComboBox fx:id="cmbCuenta" maxWidth="Infinity"/>
+        <Label text="Tipo de operación"/>
+        <ComboBox fx:id="cmbTipo" maxWidth="Infinity"/>
+        <Label text="Monto (S/)"/>
+        <TextField fx:id="txtMonto"/>
+        <Label text="Descripción"/>
+        <TextField fx:id="txtDescripcion" promptText="opcional"/>
+        <Separator/>
+        <Label text="Comisión (automática):"/>
+        <Label fx:id="lblComision"/>
+        <Label text="ITF 0.005% (según ley):"/>
+        <Label fx:id="lblItf"/>
+        <Label text="Total a descontar:"/>
+        <Label fx:id="lblTotalDescontar"/>
+        <Button text="Registrar Operación" onAction="#onRegistrar" styleClass="boton-accion"/>
+        <Label fx:id="lblMensaje" styleClass="mensaje" wrapText="true"/>
+    </VBox>
+    <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <Label text="Historial de Operaciones" styleClass="titulo-seccion"/>
+        <ListView fx:id="listaTransacciones" VBox.vgrow="ALWAYS"/>
+    </VBox>
+</HBox>

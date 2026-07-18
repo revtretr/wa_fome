@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.ucv.bankgest.controller.ClienteController"
+      spacing="20" stylesheets="@styles/app.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <VBox spacing="8" prefWidth="260">
+        <Label text="Registrar Cliente" styleClass="titulo-seccion"/>
+        <Label text="DNI"/>
+        <TextField fx:id="txtDni" promptText="8 dígitos"/>
+        <Label text="Nombre completo"/>
+        <TextField fx:id="txtNombre"/>
+        <Label text="Teléfono"/>
+        <TextField fx:id="txtTelefono"/>
+        <Button text="Registrar Cliente" onAction="#onRegistrar" styleClass="boton-accion"/>
+        <Label fx:id="lblMensaje" styleClass="mensaje" wrapText="true"/>
+    </VBox>
+    <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <Label text="Clientes del Banco" styleClass="titulo-seccion"/>
+        <ListView fx:id="listaClientes" VBox.vgrow="ALWAYS"/>
+    </VBox>
+</HBox>

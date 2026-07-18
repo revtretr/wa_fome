@@ -1,0 +1,88 @@
+/* Paleta sencilla estilo banco: azul marino + celeste + fondo claro */
+
+.fondo-login {
+    -fx-background-color: #1b3a5c;
+}
+
+.tarjeta-login {
+    -fx-background-color: #f4f7fa;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 18, 0, 0, 4);
+}
+
+.titulo-login {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b3a5c;
+}
+
+.subtitulo-login {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5a7089;
+}
+
+.fondo-app {
+    -fx-background-color: #eef2f6;
+}
+
+.barra-superior {
+    -fx-background-color: #1b3a5c;
+}
+
+.titulo-barra {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.barra-menu {
+    -fx-background-color: #2c507a;
+}
+
+.boton-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+    -fx-padding: 6 14 6 14;
+}
+
+.boton-menu:hover {
+    -fx-background-color: #3d6494;
+}
+
+.boton-accion {
+    -fx-background-color: #1b6ec2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+    -fx-padding: 8 16 8 16;
+}
+
+.boton-accion:hover {
+    -fx-background-color: #1559a0;
+}
+
+.boton-secundario {
+    -fx-background-color: #8aa2ba;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #71889f;
+}
+
+.titulo-seccion {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b3a5c;
+}
+
+.mensaje {
+    -fx-text-fill: #1b6ec2;
+    -fx-font-size: 12px;
+}

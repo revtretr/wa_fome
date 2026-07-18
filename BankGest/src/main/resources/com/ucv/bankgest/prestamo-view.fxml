@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.ucv.bankgest.controller.PrestamoController"
+      spacing="20" stylesheets="@styles/app.css">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <VBox spacing="8" prefWidth="280">
+        <Label text="Otorgar Préstamo" styleClass="titulo-seccion"/>
+        <Label text="Cliente"/>
+        <ComboBox fx:id="cmbCliente" maxWidth="Infinity"/>
+        <Label text="Monto solicitado (S/)"/>
+        <TextField fx:id="txtMonto"/>
+        <Label text="TEA anual (%)"/>
+        <TextField fx:id="txtTea" promptText="ej: 18.5"/>
+        <Label text="Número de cuotas"/>
+        <TextField fx:id="txtCuotas" promptText="ej: 12"/>
+        <Separator/>
+        <Label text="Cuota mensual (automática):"/>
+        <Label fx:id="lblCuotaMensual"/>
+        <Label text="Total a pagar:"/>
+        <Label fx:id="lblTotalPagar"/>
+        <Button text="Otorgar Préstamo" onAction="#onOtorgar" styleClass="boton-accion"/>
+        <Button text="Marcar como Pagado" onAction="#onMarcarPagado" styleClass="boton-secundario"/>
+        <Label fx:id="lblMensaje" styleClass="mensaje" wrapText="true"/>
+    </VBox>
+    <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <Label text="Préstamos Otorgados" styleClass="titulo-seccion"/>
+        <ListView fx:id="listaPrestamos" VBox.vgrow="ALWAYS"/>
+    </VBox>
+</HBox>
